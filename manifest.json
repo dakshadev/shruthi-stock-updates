@@ -1,10 +1,10 @@
 {
-  "version": "0.2.1",
-  "publishedAt": "2026-12-24T02:45:26.310Z",
-  "notes": "Telegram /backup command: ask the bot for a fresh backup file in chat. Automatic updates go live - this release was delivered through the new update channel.",
+  "version": "0.2.2",
+  "publishedAt": "2026-12-24T02:47:42.158Z",
+  "notes": "Safer updates: if a new version ever fails to start it is rolled back automatically and never re-installed; plus the Telegram /backup command.",
   "package": {
-    "url": "v0.2.1.zip",
-    "sha256": "66153ade18d9d90ed012dc7b559af551ae4c2cf8150c81e48cfd8cb941d26b74",
-    "size": 144206
+    "url": "v0.2.2.zip",
+    "sha256": "2d0cfd0cc0ee36ec33d9be59a784588e05a8bf241ddc93504359cd237e7abb92",
+    "size": 144389
   }
 }
