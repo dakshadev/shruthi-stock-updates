@@ -1,10 +1,10 @@
 {
-  "version": "0.2.2",
-  "publishedAt": "2026-12-24T02:47:42.158Z",
-  "notes": "Safer updates: if a new version ever fails to start it is rolled back automatically and never re-installed; plus the Telegram /backup command.",
+  "version": "0.2.3",
+  "publishedAt": "2026-12-24T02:49:12.926Z",
+  "notes": "Updates now arrive instantly over the GitHub API channel; Telegram /backup command; automatic rollback never retries a broken version.",
   "package": {
-    "url": "v0.2.2.zip",
-    "sha256": "2d0cfd0cc0ee36ec33d9be59a784588e05a8bf241ddc93504359cd237e7abb92",
-    "size": 144389
+    "url": "v0.2.3.zip",
+    "sha256": "be79fe6a52bc740e5a9a027c077d0d3b6eedab8ae414cc776d9ee1986d0d3edb",
+    "size": 144714
   }
 }

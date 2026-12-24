@@ -8,4 +8,4 @@ Installed copies of the app check `manifest.json` on the `main` branch, verify
 each package by size and SHA-256, install it beside their data and apply it on
 the next start. The stock database is never modified by an update.
 
-App feed URL: `https://raw.githubusercontent.com/dakshadev/shruthi-stock-updates/main/manifest.json`
+App feed URL: `https://api.github.com/repos/dakshadev/shruthi-stock-updates/contents/manifest.json?ref=main`
