@@ -1,10 +1,10 @@
 {
-  "version": "0.2.3",
-  "publishedAt": "2026-12-24T02:49:12.926Z",
-  "notes": "Updates now arrive instantly over the GitHub API channel; Telegram /backup command; automatic rollback never retries a broken version.",
+  "version": "0.3.0",
+  "publishedAt": "2026-12-25T06:12:03.676Z",
+  "notes": "Sales panel (record sales by scan/code, daily totals, profit, payment split, top items, 14-day chart, history with cancel), barcodes with USB/Bluetooth scanner capture, same item code can no longer be added twice (existing duplicates merge on upgrade), Telegram /sale and /today with optional daily closing summary.",
   "package": {
-    "url": "v0.2.3.zip",
-    "sha256": "be79fe6a52bc740e5a9a027c077d0d3b6eedab8ae414cc776d9ee1986d0d3edb",
-    "size": 144714
+    "url": "v0.3.0.zip",
+    "sha256": "0f62e3d39042bb11e98f5718d1ae5a39c51f443ec155b2281435b93a1e5c5df1",
+    "size": 165435
   }
 }
